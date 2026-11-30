@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.6] - 2026-11-30
+
+### Fixed
+
+- Python wheels and locked CLI builds now use toml 1.2.3 when loading
+  language configurations. This fixes a stack overflow on malformed TOML
+  and applies the parser's recursion limit to keys.
+
+### Changed
+
+- Updated anyhow to 1.0.105 and env_logger to 0.11.12 in Cargo.lock.
+- Updated the coverage workflow's install-action and the Python development
+  dependency types-setuptools.
+
 ## [0.4.5] - 2026-11-24
 
 ### Fixed
@@ -331,7 +345,8 @@ public Rust API and the CPython 3.10 stable ABI (`abi3-py310`) remain unchanged.
 - Safe handling of untrusted text input with bounded memory usage
 - UTF-8 validation at chunk boundaries
 
-[Unreleased]: https://github.com/sog4be/sakurs/compare/v0.4.5...HEAD
+[Unreleased]: https://github.com/sog4be/sakurs/compare/v0.4.6...HEAD
+[0.4.6]: https://github.com/sog4be/sakurs/releases/tag/v0.4.6
 [0.4.5]: https://github.com/sog4be/sakurs/releases/tag/v0.4.5
 [0.4.4]: https://github.com/sog4be/sakurs/releases/tag/v0.4.4
 [0.4.3]: https://github.com/sog4be/sakurs/compare/v0.4.2...v0.4.3
